@@ -1,0 +1,82 @@
+[
+  {
+    "name": "_GRECAPTCHA",
+    "value": "09AKhCRwgiGCmkfKfYRkt96PH7L5q0wQhRK4ax4uBbM7xYHeItHOiB3buwfDFWPWt2uk8FC5uH8goNauaMDFVj3fQ",
+    "domain": "www.google.com",
+    "path": "/recaptcha",
+    "expires": 1795299029.84948,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "datr",
+    "value": "ucgUairmGfmMvA3PS4N5MmJ2",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1814307001.223462,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sb",
+    "value": "ucgUauADPc_tA8cUZaVOSnIF",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1814307099.851178,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "wd",
+    "value": "1280x800",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1780351904,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "c_user",
+    "value": "100023272366322",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1811283102.455063,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "fr",
+    "value": "1MTsEyS412VhOGEFJ.AWftNc_GvmFMpp0XUGMK9Nf39EJIm8PYWV9w1u9Kq-4XmQ43cc4.BqFMke..AAA.0.0.BqFMke.AWca2xWiX1yr5oShpFwdtbGC1Vc",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1787523102.457351,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "xs",
+    "value": "22%3Ab7r6vFgjatCS7A%3A2%3A1779747095%3A-1%3A-1%3A%3AAcxDgnn2nHRNo0vX2RN6lxpvTDShi2lb8C_wI4euuQ",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": 1811283102.458214,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "presence",
+    "value": "C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1779747106223%2C%22v%22%3A1%7D",
+    "domain": ".facebook.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]
